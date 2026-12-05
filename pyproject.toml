@@ -1,0 +1,28 @@
+[project]
+name = "ss-auto"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ash31393", email = "58098989+Ash31393@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mss>=10.2.0",
+    "pillow>=13.0.0",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+ss-auto = "ss_auto:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
