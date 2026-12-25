@@ -9,7 +9,8 @@
 
 | Test / command | Expected result | Observed result | Status | Evidence |
 |---|---|---|---|---|
-| `uv run ss-auto` | Prints initial entry-point greeting | `Hello from ss-auto!` | PASS | Terminal output during Phase 0 inspection |
+| `uv run ss-auto` (Phase 0 greeting) | Prints initial entry-point greeting | `Hello from ss-auto!` | PASS | Terminal output during Phase 0 inspection |
+| `uv run ss-auto` (Section 1.1 single capture) | Captures primary monitor to `screenshots/YYYY-MM-DD_HH-MM-SS.png` and exits | `Saved: screenshots\2026-12-23_19-54-28.png` (valid dual/vertical monitor image verified in IDE) | PASS | User terminal & screenshot `2026-12-23_19-54-28.png` |
 | `uv run pytest` | Automated unit test suite | Not yet created (scheduled for Phase 2) | NOT RUN | — |
 
 ## Reproduction notes

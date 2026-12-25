@@ -13,7 +13,8 @@
 | Repository, branch, and environment verified | **VERIFIED** | `git status -sb` -> `main...origin/main`; `uv 0.12.5`; `Python 3.13.15` in `.venv`; `uv run ss-auto` -> `Hello from ss-auto!` |
 | Shared agent framework activated at root | **APPLIED** | Created root `AGENTS.md`, `.cursor/rules/*.mdc`, `.cursor/agents/*.md`, and `agent-workflow/*` without modifying `shared-agent-framework/` subtree (`4a74437`) |
 | `.gitignore` updated for screenshots, settings, caches, and builds | **APPLIED** | Updated `.gitignore` to ignore `screenshots/`, `output/`, `.venv/`, caches, `dist/`, `build/`, `*.spec`, `*.exe`, and local JSON/env settings |
-| Phase 1, Section 1.1 (`capture_single_screenshot`) | **PROPOSED** | Paste-ready code provided in chat for `src/ss_auto/capture.py` and `src/ss_auto/__init__.py`; awaiting user paste and verification run |
+| Phase 1, Section 1.1 (`capture_single_screenshot`) | **VERIFIED** | User applied `src/ss_auto/capture.py` and `src/ss_auto/__init__.py`, ran `uv run ss-auto`, produced `Saved: screenshots\2026-12-23_19-54-28.png`, and verified image in editor |
+| Phase 1, Section 1.2 (`run_timed_capture`, `build_unique_filepath`, & `mss.MSS`) | **PROPOSED** | Proposed in chat; awaiting user paste and verification |
 | Automated unit tests (`pytest`) | **NOT RUN** | No `tests/` directory created yet (scheduled for Phase 2) |
 | Changes committed / pushed | **NOT COMMITTED** | Working tree changes left uncommitted per user instruction |
 

@@ -4,7 +4,8 @@ This is an index of project-specific explanations, not a substitute for them. Te
 
 | Topic / symbol | Source path | Covered revision | Technical | Analogy | Cross-language | Verification |
 |---|---|---|---|---|---|---|
-| `capture_single_screenshot` (Proposed) | `src/ss_auto/capture.py` | `22a4e9e` (working tree) | Pending checkpoint | Pending checkpoint | Pending checkpoint | Proposed — awaiting `uv run ss-auto` |
+| `capture_single_screenshot` (Verified) | `src/ss_auto/capture.py` | `22a4e9e` (working tree) | Explained in chat + debugger trace | Pending specialist checkpoint | Pending specialist checkpoint | Verified via `uv run ss-auto` -> `screenshots\2026-12-23_19-54-28.png` |
+| `build_unique_filepath` & `run_timed_capture` (Proposed) | `src/ss_auto/capture.py` | `22a4e9e` (working tree) | Explained in chat + debugger trace | Pending specialist checkpoint | Pending specialist checkpoint | Proposed — awaiting user verification |
 
 ## Rules
 - Record real file/function references and Git revision or diff baseline.
